@@ -1,0 +1,3 @@
+GUIA;12345678-9;Carlos Muñoz;Av. Costanera 120;Llanquihue;Inglés
+COLABORADOR;76543210-K;Transporte Sur;Ruta 5 Sur;Puerto Montt;Transporte
+VEHICULO;ABCD-12;Mercedes Sprinter;18

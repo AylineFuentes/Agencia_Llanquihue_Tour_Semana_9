@@ -1,0 +1,3 @@
+PASEO;Navegación Lago Llanquihue;45000;3;Catamarán
+CULTURAL;Ruta Colonial Puerto Varas;35000;4;Museo Pablo Fierro
+GASTRONOMICA;Sabores del Sur;60000;5;Curanto
